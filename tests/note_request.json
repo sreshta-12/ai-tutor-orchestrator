@@ -1,0 +1,14 @@
+{
+  "user_info": {
+    "user_id": "u123",
+    "name": "Sreshta",
+    "grade_level": "undergrad",
+    "mastery_level_summary": "intermediate",
+    "learning_style_summary": "visual",
+    "emotional_state_summary": "motivated"
+  },
+  "chat_history": [
+    {"role": "user", "content": "I need notes on TCP basics, intermediate level. Make them concise."}
+  ],
+  "message": "Create notes for TCP basics"
+}
